@@ -1,0 +1,25 @@
+{
+  "name": "notabotbut",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Miweoroooo192/TrollboxTerminal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Miweoroooo192/TrollboxTerminal/issues"
+  },
+  "homepage": "https://github.com/Miweoroooo192/TrollboxTerminal#readme",
+  "dependencies": {
+    "he": "^1.2.0",
+    "socket.io-client": "^2.5.0"
+  }
+}
